@@ -1,0 +1,8 @@
+@keyframes mascotFloat { 0%,100%{transform:translateY(0) rotate(-2deg)} 50%{transform:translateY(-7px) rotate(2deg)} }
+@keyframes mascotBounce { 0%,100%{transform:translateY(0) scale(1)} 35%{transform:translateY(-16px) scale(1.06)} 65%{transform:translateY(2px) scale(.98)} }
+@keyframes mascotSad { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-5px) rotate(-4deg)} 75%{transform:translateX(5px) rotate(4deg)} }
+@keyframes shake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-5px)} 75%{transform:translateX(5px)} }
+@keyframes sparkle { 0%,100%{opacity:.45;transform:scale(.8) rotate(0)} 50%{opacity:1;transform:scale(1.2) rotate(20deg)} }
+@keyframes popIn { from{opacity:0;transform:translateY(7px)} to{opacity:1;transform:translateY(0)} }
+@keyframes celebrate { from{transform:rotate(-5deg) translateY(0)} to{transform:rotate(5deg) translateY(-9px)} }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

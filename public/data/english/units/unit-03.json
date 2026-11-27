@@ -1,0 +1,177 @@
+{
+  "id": "unit-03",
+  "title": "Everyday objects",
+  "description": "Artículos y objetos cotidianos",
+  "lessons": [
+    {
+      "id": "a1-objects-01",
+      "title": "At home",
+      "description": "Identifica objetos comunes",
+      "exercises": [
+        {
+          "id": "a1-objects-01-e01",
+          "type": "multiple-choice",
+          "prompt": "¿Qué significa “chair”?",
+          "options": [
+            "Mesa",
+            "Silla",
+            "Puerta"
+          ],
+          "answer": "Silla",
+          "tip": "Chair significa silla.",
+          "xp": 10,
+          "speech": "Chair",
+          "conceptId": "chair"
+        },
+        {
+          "id": "a1-objects-01-e02",
+          "type": "fill-blank",
+          "prompt": "Completa: This is ___ book.",
+          "acceptedAnswers": [
+            "a"
+          ],
+          "tip": "Usa a antes de un sonido consonántico.",
+          "xp": 10,
+          "conceptId": "article-a",
+          "speech": "This is a book"
+        },
+        {
+          "id": "a1-objects-01-e03",
+          "type": "word-order",
+          "prompt": "Ordena: Esta es una silla.",
+          "words": [
+            "chair",
+            "a",
+            "This",
+            "is"
+          ],
+          "correctAnswer": [
+            "This",
+            "is",
+            "a",
+            "chair"
+          ],
+          "tip": "This is se usa para presentar algo cercano.",
+          "xp": 15,
+          "conceptId": "chair",
+          "speech": "This is a chair"
+        },
+        {
+          "id": "a1-objects-01-e04",
+          "type": "listening",
+          "prompt": "Escucha y selecciona la frase.",
+          "options": [
+            "A table",
+            "An apple",
+            "A chair"
+          ],
+          "answer": "An apple",
+          "tip": "An precede a un sonido vocálico.",
+          "xp": 10,
+          "speech": "An apple",
+          "conceptId": "article-an"
+        },
+        {
+          "id": "a1-objects-01-e05",
+          "type": "reading",
+          "prompt": "¿Qué hay en la mesa?",
+          "options": [
+            "Una silla",
+            "Un libro",
+            "Una puerta"
+          ],
+          "answer": "Un libro",
+          "tip": "On the table significa sobre la mesa.",
+          "xp": 10,
+          "conceptId": "book",
+          "passage": "This is my room. A book is on the table."
+        }
+      ]
+    },
+    {
+      "id": "a1-objects-02",
+      "title": "Things around me",
+      "description": "Practica a/an y posesivos",
+      "exercises": [
+        {
+          "id": "a1-objects-02-e01",
+          "type": "multiple-choice",
+          "prompt": "Elige la opción correcta: ___ orange.",
+          "options": [
+            "A",
+            "An",
+            "Is"
+          ],
+          "answer": "An",
+          "tip": "An precede al sonido vocálico.",
+          "xp": 10,
+          "speech": "An orange",
+          "conceptId": "article-an"
+        },
+        {
+          "id": "a1-objects-02-e02",
+          "type": "fill-blank",
+          "prompt": "Completa: This is ___ chair.",
+          "acceptedAnswers": [
+            "a"
+          ],
+          "tip": "Chair empieza por sonido consonántico.",
+          "xp": 10,
+          "conceptId": "article-a",
+          "speech": "This is a chair"
+        },
+        {
+          "id": "a1-objects-02-e03",
+          "type": "word-order",
+          "prompt": "Ordena: Este es mi libro.",
+          "words": [
+            "my",
+            "book",
+            "is",
+            "This"
+          ],
+          "correctAnswer": [
+            "This",
+            "is",
+            "my",
+            "book"
+          ],
+          "tip": "My expresa posesión.",
+          "xp": 15,
+          "conceptId": "book",
+          "speech": "This is my book"
+        },
+        {
+          "id": "a1-objects-02-e04",
+          "type": "listening",
+          "prompt": "Escucha y selecciona.",
+          "options": [
+            "My chair",
+            "My apple",
+            "My book"
+          ],
+          "answer": "My chair",
+          "tip": "My chair significa mi silla.",
+          "xp": 10,
+          "speech": "My chair",
+          "conceptId": "chair"
+        },
+        {
+          "id": "a1-objects-02-e05",
+          "type": "reading",
+          "prompt": "¿De quién es el libro?",
+          "options": [
+            "De Eva",
+            "De Tom",
+            "De Ana"
+          ],
+          "answer": "De Eva",
+          "tip": "My name is indica el nombre de quien habla.",
+          "xp": 10,
+          "conceptId": "book",
+          "passage": "My name is Eva. This is my book."
+        }
+      ]
+    }
+  ]
+}

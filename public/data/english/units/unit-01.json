@@ -1,0 +1,315 @@
+{
+  "id": "unit-01",
+  "title": "Greetings",
+  "lessons": [
+    {
+      "id": "a1-greetings-01",
+      "title": "Hello!",
+      "exercises": [
+        {
+          "prompt": "¿Cómo se dice “Buenos días” en inglés?",
+          "word": "Buenos días",
+          "options": [
+            "Good morning",
+            "Good night",
+            "Good afternoon",
+            "Good evening"
+          ],
+          "answer": "Good morning",
+          "tip": "¡Exacto! “Good morning” se utiliza por la mañana.",
+          "speech": "Good morning",
+          "id": "a1-u01-l01-e01",
+          "type": "multiple-choice",
+          "xp": 10,
+          "conceptId": "morning"
+        },
+        {
+          "prompt": "¿Cómo se dice “Gracias” en inglés?",
+          "word": "Gracias",
+          "options": [
+            "Please",
+            "Sorry",
+            "Thank you",
+            "Goodbye"
+          ],
+          "answer": "Thank you",
+          "tip": "¡Muy bien! “Thank you” significa gracias.",
+          "speech": "Thank you",
+          "id": "a1-u01-l01-e02",
+          "type": "multiple-choice",
+          "xp": 10,
+          "conceptId": "thanks"
+        },
+        {
+          "prompt": "¿Qué significa “How are you?”",
+          "word": "How are you?",
+          "options": [
+            "¿Cómo te llamas?",
+            "¿Cómo estás?",
+            "¿Dónde vives?",
+            "¿Cuántos años tienes?"
+          ],
+          "answer": "¿Cómo estás?",
+          "tip": "¡Correcto! Es una forma común de preguntar cómo está alguien.",
+          "speech": "How are you?",
+          "id": "a1-u01-l01-e03",
+          "type": "multiple-choice",
+          "xp": 10,
+          "conceptId": "how-are-you"
+        },
+        {
+          "prompt": "Completa la frase: “My name ___ Alex.”",
+          "word": "My name ___ Alex.",
+          "options": [
+            "am",
+            "are",
+            "is",
+            "be"
+          ],
+          "answer": "is",
+          "tip": "¡Genial! Usamos “is” con he, she, it y con “my name”.",
+          "speech": "My name is Alex",
+          "id": "a1-u01-l01-e04",
+          "type": "multiple-choice",
+          "xp": 10,
+          "conceptId": "my-name"
+        },
+        {
+          "prompt": "¿Cómo se dice “Por favor” en inglés?",
+          "word": "Por favor",
+          "options": [
+            "Welcome",
+            "Excuse me",
+            "Please",
+            "See you"
+          ],
+          "answer": "Please",
+          "tip": "¡Excelente! “Please” hace que una petición sea más amable.",
+          "speech": "Please",
+          "id": "a1-u01-l01-e05",
+          "type": "multiple-choice",
+          "xp": 10,
+          "conceptId": "please"
+        },
+        {
+          "id": "a1-u01-l01-e06",
+          "type": "fill-blank",
+          "prompt": "Completa: Good ___! (¡Buenos días!)",
+          "acceptedAnswers": [
+            "morning"
+          ],
+          "hint": "La palabra que significa mañana.",
+          "tip": "Good morning es un saludo matutino.",
+          "speech": "Good morning",
+          "xp": 10,
+          "conceptId": "morning"
+        },
+        {
+          "id": "a1-u01-l01-e07",
+          "type": "word-order",
+          "prompt": "Ordena: Mi nombre es Alex.",
+          "words": [
+            "name",
+            "Alex",
+            "My",
+            "is"
+          ],
+          "correctAnswer": [
+            "My",
+            "name",
+            "is",
+            "Alex"
+          ],
+          "tip": "En inglés usamos My name is seguido del nombre.",
+          "speech": "My name is Alex",
+          "xp": 15,
+          "conceptId": "my-name"
+        },
+        {
+          "id": "a1-u01-l01-e08",
+          "type": "fill-blank",
+          "prompt": "Completa: How ___ you? (¿Cómo estás?)",
+          "acceptedAnswers": [
+            "are"
+          ],
+          "hint": "Forma del verbo to be que acompaña a you.",
+          "tip": "Con you utilizamos are.",
+          "speech": "How are you?",
+          "xp": 10,
+          "conceptId": "how-are-you"
+        },
+        {
+          "id": "a1-u01-l01-e09",
+          "type": "word-order",
+          "prompt": "Ordena: Estoy bien, gracias. (sin puntuación)",
+          "words": [
+            "fine",
+            "you",
+            "I",
+            "thank",
+            "am"
+          ],
+          "correctAnswer": [
+            "I",
+            "am",
+            "fine",
+            "thank",
+            "you"
+          ],
+          "tip": "I am fine, thank you es una respuesta habitual a How are you?",
+          "speech": "I am fine, thank you",
+          "xp": 15,
+          "conceptId": "thanks"
+        }
+      ],
+      "description": "Saludos y expresiones básicas"
+    },
+    {
+      "id": "a1-greetings-02",
+      "title": "Introductions",
+      "description": "Preséntate y pregunta nombres",
+      "exercises": [
+        {
+          "id": "a1-greetings-02-e01",
+          "type": "multiple-choice",
+          "prompt": "¿Cómo preguntas el nombre de alguien?",
+          "xp": 10,
+          "options": [
+            "How old are you?",
+            "What is your name?",
+            "Where are you?"
+          ],
+          "speech": "What is your name?",
+          "tip": "What is your name? significa ¿Cómo te llamas?",
+          "answer": "What is your name?",
+          "conceptId": "ask-name"
+        },
+        {
+          "id": "a1-greetings-02-e02",
+          "type": "fill-blank",
+          "prompt": "Completa: I ___ Sofia.",
+          "xp": 10,
+          "speech": "I am Sofia",
+          "tip": "I se combina con am.",
+          "acceptedAnswers": [
+            "am"
+          ],
+          "conceptId": "to-be-am"
+        },
+        {
+          "id": "a1-greetings-02-e03",
+          "type": "word-order",
+          "prompt": "Ordena: Encantado de conocerte.",
+          "xp": 15,
+          "words": [
+            "meet",
+            "Nice",
+            "you",
+            "to"
+          ],
+          "speech": "Nice to meet you",
+          "tip": "Nice to meet you es una expresión de cortesía.",
+          "correctAnswer": [
+            "Nice",
+            "to",
+            "meet",
+            "you"
+          ],
+          "conceptId": "meet-you"
+        },
+        {
+          "id": "a1-greetings-02-e04",
+          "type": "listening",
+          "prompt": "Escucha y selecciona lo que oyes.",
+          "xp": 10,
+          "options": [
+            "My name is Sam",
+            "I am fine",
+            "My name is Tom"
+          ],
+          "speech": "My name is Sam",
+          "tip": "My name is Sam significa Me llamo Sam.",
+          "answer": "My name is Sam",
+          "conceptId": "my-name"
+        },
+        {
+          "id": "a1-greetings-02-e05",
+          "type": "speaking",
+          "prompt": "Lee en voz alta: Nice to meet you.",
+          "xp": 10,
+          "speech": "Nice to meet you",
+          "tip": "Practica la frase completa.",
+          "acceptedAnswers": [
+            "Nice to meet you"
+          ],
+          "conceptId": "meet-you"
+        }
+      ]
+    },
+    {
+      "id": "a1-greetings-03",
+      "title": "Goodbye!",
+      "description": "Despedidas y comprensión",
+      "exercises": [
+        {
+          "id": "a1-greetings-03-e01",
+          "type": "multiple-choice",
+          "prompt": "¿Cómo te despides por la noche?",
+          "xp": 10,
+          "options": [
+            "Good morning",
+            "Good night",
+            "Good afternoon"
+          ],
+          "speech": "Good night",
+          "tip": "Good night se usa al despedirse por la noche.",
+          "answer": "Good night",
+          "conceptId": "good-night"
+        },
+        {
+          "id": "a1-greetings-03-e02",
+          "type": "fill-blank",
+          "prompt": "Completa: See you ___ (Hasta mañana).",
+          "xp": 10,
+          "speech": "See you tomorrow",
+          "tip": "Tomorrow significa mañana, el día siguiente.",
+          "acceptedAnswers": [
+            "tomorrow"
+          ],
+          "conceptId": "tomorrow"
+        },
+        {
+          "id": "a1-greetings-03-e03",
+          "type": "reading",
+          "prompt": "¿Cuándo se volverán a ver?",
+          "xp": 10,
+          "passage": "Emma: Goodbye, Leo! See you tomorrow.\nLeo: Bye, Emma!",
+          "options": [
+            "Hoy",
+            "Mañana",
+            "El lunes"
+          ],
+          "tip": "Tomorrow significa mañana.",
+          "answer": "Mañana",
+          "conceptId": "tomorrow"
+        },
+        {
+          "id": "a1-greetings-03-e04",
+          "type": "listening",
+          "prompt": "Escucha y elige la expresión.",
+          "xp": 10,
+          "options": [
+            "See you later",
+            "Good morning",
+            "Thank you"
+          ],
+          "speech": "See you later",
+          "tip": "See you later significa Hasta luego.",
+          "answer": "See you later",
+          "conceptId": "see-you-later"
+        }
+      ]
+    }
+  ],
+  "description": "Saluda y preséntate en inglés"
+}

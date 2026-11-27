@@ -1,0 +1,29 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owner(uid) { return request.auth != null && request.auth.uid == uid; }
+    match /english_profiles/{uid} {
+      allow get: if owner(uid);
+      allow create, update: if owner(uid) && valid();
+      function valid() {
+        let d = request.resource.data;
+        let p = d.progress;
+        return d.keys().hasAll(['schemaVersion','progress','receipts','updatedAt'])
+          && d.keys().hasOnly(['schemaVersion','progress','receipts','updatedAt'])
+          && d.schemaVersion == 2 && d.updatedAt == request.time
+          && d.receipts is map && d.receipts.size() <= 100
+          && p is map && p.keys().hasAll(['version','xp','sessions','lessons','items','days','sound','name','dailyGoal','dailyXP'])
+          && p.keys().hasOnly(['version','xp','sessions','lessons','items','days','sound','name','dailyGoal','dailyXP'])
+          && p.version == 1 && p.xp is int && p.xp >= 0 && p.xp <= 100000000
+          && p.sessions is int && p.sessions >= 0 && p.sessions <= 1000000
+          && p.lessons is map && p.lessons.size() <= 1000
+          && p.items is map && p.items.size() <= 4000
+          && p.days is list && p.days.size() <= 10000
+          && p.sound is bool && p.name is string && p.name.size() <= 40
+          && p.dailyGoal in [20,50,100,150]
+          && p.dailyXP is map && p.dailyXP.size() <= 10000;
+      }
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}

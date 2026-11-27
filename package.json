@@ -1,0 +1,8 @@
+{
+  "type": "module",
+  "scripts": {
+    "test": "node tests/engine.test.mjs && node tests/progress.test.mjs && node tests/access.test.mjs && node tests/sync.test.mjs && node tests/content.test.mjs"
+  },
+  "name": "sabelotodo-english",
+  "version": "2.0.0-beta.1"
+}

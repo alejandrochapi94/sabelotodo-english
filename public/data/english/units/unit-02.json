@@ -1,0 +1,178 @@
+{
+  "id": "unit-02",
+  "title": "Personal information",
+  "description": "Edad, origen y datos personales",
+  "lessons": [
+    {
+      "id": "a1-personal-01",
+      "title": "About me",
+      "description": "Habla de ti",
+      "exercises": [
+        {
+          "id": "a1-personal-01-e01",
+          "type": "multiple-choice",
+          "prompt": "¿Cómo dices que eres de Ecuador?",
+          "xp": 10,
+          "options": [
+            "I live in English",
+            "I am from Ecuador",
+            "I have Ecuador"
+          ],
+          "speech": "I am from Ecuador",
+          "tip": "I am from expresa origen.",
+          "answer": "I am from Ecuador",
+          "conceptId": "origin"
+        },
+        {
+          "id": "a1-personal-01-e02",
+          "type": "fill-blank",
+          "prompt": "Completa: She ___ from Quito.",
+          "xp": 10,
+          "speech": "She is from Quito",
+          "tip": "She se combina con is.",
+          "acceptedAnswers": [
+            "is"
+          ],
+          "conceptId": "to-be-is"
+        },
+        {
+          "id": "a1-personal-01-e03",
+          "type": "word-order",
+          "prompt": "Ordena: Tengo veinte años.",
+          "xp": 15,
+          "words": [
+            "old",
+            "twenty",
+            "I",
+            "years",
+            "am"
+          ],
+          "speech": "I am twenty years old",
+          "tip": "La edad se expresa con el verbo to be.",
+          "correctAnswer": [
+            "I",
+            "am",
+            "twenty",
+            "years",
+            "old"
+          ],
+          "conceptId": "age"
+        },
+        {
+          "id": "a1-personal-01-e04",
+          "type": "reading",
+          "prompt": "¿De dónde es Ana?",
+          "xp": 10,
+          "passage": "Hello! I am Ana. I am from Ecuador. I live in Ibarra.",
+          "options": [
+            "Perú",
+            "Ecuador",
+            "Colombia"
+          ],
+          "tip": "I am from Ecuador indica su país de origen.",
+          "answer": "Ecuador",
+          "conceptId": "origin"
+        },
+        {
+          "id": "a1-personal-01-e05",
+          "type": "speaking",
+          "prompt": "Lee en voz alta: I am from Ecuador.",
+          "xp": 10,
+          "speech": "I am from Ecuador",
+          "tip": "Practica la frase completa.",
+          "acceptedAnswers": [
+            "I am from Ecuador"
+          ],
+          "conceptId": "origin"
+        }
+      ]
+    },
+    {
+      "id": "a1-personal-02",
+      "title": "Numbers and age",
+      "description": "Pregunta y responde la edad",
+      "exercises": [
+        {
+          "id": "a1-personal-02-e01",
+          "type": "multiple-choice",
+          "prompt": "¿Qué número es twelve?",
+          "xp": 10,
+          "options": [
+            "20",
+            "12",
+            "2"
+          ],
+          "speech": "Twelve",
+          "tip": "Twelve es doce.",
+          "answer": "12",
+          "conceptId": "numbers"
+        },
+        {
+          "id": "a1-personal-02-e02",
+          "type": "listening",
+          "prompt": "Escucha el número.",
+          "xp": 10,
+          "options": [
+            "Fifty",
+            "Five",
+            "Fifteen"
+          ],
+          "speech": "Fifteen",
+          "tip": "Fifteen es quince.",
+          "answer": "Fifteen",
+          "conceptId": "numbers"
+        },
+        {
+          "id": "a1-personal-02-e03",
+          "type": "fill-blank",
+          "prompt": "Completa: How old ___ you?",
+          "xp": 10,
+          "speech": "How old are you?",
+          "tip": "Con you usamos are.",
+          "acceptedAnswers": [
+            "are"
+          ],
+          "conceptId": "ask-age"
+        },
+        {
+          "id": "a1-personal-02-e04",
+          "type": "word-order",
+          "prompt": "Ordena: Ella tiene diez años.",
+          "xp": 15,
+          "words": [
+            "years",
+            "She",
+            "old",
+            "is",
+            "ten"
+          ],
+          "speech": "She is ten years old",
+          "tip": "She is expresa la edad.",
+          "correctAnswer": [
+            "She",
+            "is",
+            "ten",
+            "years",
+            "old"
+          ],
+          "conceptId": "age"
+        },
+        {
+          "id": "a1-personal-02-e05",
+          "type": "reading",
+          "prompt": "¿Cuántos años tiene Ben?",
+          "xp": 10,
+          "passage": "My name is Ben. I am eighteen years old.",
+          "options": [
+            "8",
+            "18",
+            "80"
+          ],
+          "tip": "Eighteen significa dieciocho.",
+          "answer": "18",
+          "conceptId": "age"
+        }
+      ]
+    }
+  ]
+}

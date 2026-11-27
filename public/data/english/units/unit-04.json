@@ -1,0 +1,173 @@
+{
+  "id": "unit-04",
+  "title": "Daily life",
+  "description": "Rutinas y presente simple",
+  "lessons": [
+    {
+      "id": "a1-routine-01",
+      "title": "My morning",
+      "description": "Expresa rutinas",
+      "exercises": [
+        {
+          "id": "a1-routine-01-e01",
+          "type": "multiple-choice",
+          "prompt": "¿Qué significa “I wake up”?",
+          "options": [
+            "Me despierto",
+            "Me duermo",
+            "Estudio"
+          ],
+          "answer": "Me despierto",
+          "tip": "Wake up significa despertarse.",
+          "xp": 10,
+          "speech": "I wake up",
+          "conceptId": "wake-up"
+        },
+        {
+          "id": "a1-routine-01-e02",
+          "type": "fill-blank",
+          "prompt": "Completa: I ___ breakfast.",
+          "acceptedAnswers": [
+            "eat"
+          ],
+          "tip": "Eat significa comer.",
+          "xp": 10,
+          "conceptId": "eat-breakfast",
+          "speech": "I eat breakfast"
+        },
+        {
+          "id": "a1-routine-01-e03",
+          "type": "word-order",
+          "prompt": "Ordena: Yo estudio inglés.",
+          "words": [
+            "English",
+            "study",
+            "I"
+          ],
+          "correctAnswer": [
+            "I",
+            "study",
+            "English"
+          ],
+          "tip": "Con I usamos la forma base del verbo.",
+          "xp": 15,
+          "conceptId": "study",
+          "speech": "I study English"
+        },
+        {
+          "id": "a1-routine-01-e04",
+          "type": "listening",
+          "prompt": "Escucha y selecciona.",
+          "options": [
+            "I drink water",
+            "I eat breakfast",
+            "I study English"
+          ],
+          "answer": "I drink water",
+          "tip": "Drink significa beber.",
+          "xp": 10,
+          "speech": "I drink water",
+          "conceptId": "drink"
+        },
+        {
+          "id": "a1-routine-01-e05",
+          "type": "reading",
+          "prompt": "¿Qué estudia Ben?",
+          "options": [
+            "Francés",
+            "Inglés",
+            "Matemáticas"
+          ],
+          "answer": "Inglés",
+          "tip": "English significa inglés.",
+          "xp": 10,
+          "conceptId": "study",
+          "passage": "I am Ben. I wake up at seven. I study English."
+        }
+      ]
+    },
+    {
+      "id": "a1-routine-02",
+      "title": "My day",
+      "description": "Habla de hábitos sencillos",
+      "exercises": [
+        {
+          "id": "a1-routine-02-e01",
+          "type": "fill-blank",
+          "prompt": "Completa: She ___ English.",
+          "acceptedAnswers": [
+            "studies"
+          ],
+          "tip": "Con she, study cambia a studies.",
+          "xp": 10,
+          "conceptId": "study",
+          "speech": "She studies English"
+        },
+        {
+          "id": "a1-routine-02-e02",
+          "type": "multiple-choice",
+          "prompt": "Elige la frase correcta: Él bebe agua.",
+          "options": [
+            "He drink water",
+            "He drinks water",
+            "He drinking water"
+          ],
+          "answer": "He drinks water",
+          "tip": "Con he añadimos -s a drink.",
+          "xp": 10,
+          "speech": "He drinks water",
+          "conceptId": "drink"
+        },
+        {
+          "id": "a1-routine-02-e03",
+          "type": "word-order",
+          "prompt": "Ordena: Como el desayuno.",
+          "words": [
+            "breakfast",
+            "I",
+            "eat"
+          ],
+          "correctAnswer": [
+            "I",
+            "eat",
+            "breakfast"
+          ],
+          "tip": "El sujeto va antes del verbo.",
+          "xp": 15,
+          "conceptId": "eat-breakfast",
+          "speech": "I eat breakfast"
+        },
+        {
+          "id": "a1-routine-02-e04",
+          "type": "listening",
+          "prompt": "Escucha y selecciona.",
+          "options": [
+            "I wake up at seven",
+            "I study at seven",
+            "I eat at seven"
+          ],
+          "answer": "I wake up at seven",
+          "tip": "At seven indica la hora.",
+          "xp": 10,
+          "speech": "I wake up at seven",
+          "conceptId": "wake-up"
+        },
+        {
+          "id": "a1-routine-02-e05",
+          "type": "reading",
+          "prompt": "¿Qué hace Sara por la mañana?",
+          "options": [
+            "Bebe agua",
+            "Estudia francés",
+            "Come manzanas"
+          ],
+          "answer": "Bebe agua",
+          "tip": "Drinks water significa bebe agua.",
+          "xp": 10,
+          "conceptId": "drink",
+          "passage": "Sara wakes up early. She drinks water in the morning."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+export const KEY='sabelotodo.progress.v1';
+export const empty=()=>({version:1,xp:0,lessons:{},items:{},days:[],sound:true,dailyGoal:50,dailyXP:{},name:'Student',sessions:0});
+export function load(storage=localStorage){try{const p=JSON.parse(storage.getItem(KEY));return p?.version===1?{...empty(),...p}:empty()}catch{return empty()}}
+export function save(p,storage=localStorage){try{storage.setItem(KEY,JSON.stringify(p));return true}catch{return false}}
+export function day(date=new Date()){return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`}
+export function streak(days,now=new Date()){let d=new Date(now);let n=0; if(!days.includes(day(d)))d.setDate(d.getDate()-1);while(days.includes(day(d))){n++;d.setDate(d.getDate()-1)}return n}
+export function recordItem(p,id,correct,now=Date.now()){const old=p.items[id]||{correct:0,incorrect:0,stage:0};const stage=correct?Math.min(old.stage+1,5):0;const intervals=[0,1,3,7,14,30];p.items[id]={correct:old.correct+Number(correct),incorrect:old.incorrect+Number(!correct),stage,lastAt:now,due:now+intervals[stage]*86400000};}
+export function dueItems(p,exercises,now=Date.now()){return exercises.filter(e=>p.items[e.id]&&p.items[e.id].due<=now).sort((a,b)=>p.items[a.id].due-p.items[b.id].due)}
+export function finish(p,id,results,now=new Date()){const scored=results.filter(r=>!r.skipped);const correct=scored.filter(r=>r.correct).length;const passed=scored.length>0&&scored.length/results.length>=0.8&&correct/scored.length>=0.7;const xp=scored.reduce((n,r)=>n+r.xpEarned,0);p.xp+=xp;p.dailyXP[day(now)]=(p.dailyXP[day(now)]||0)+xp;p.sessions++;if(!p.days.includes(day(now)))p.days.push(day(now));if(id){const old=p.lessons[id]||{attempts:0,passed:false,best:0};p.lessons[id]={attempts:old.attempts+1,passed:old.passed||passed,best:Math.max(old.best,scored.length?correct/scored.length:0)}}const concepts=new Map();for(const r of scored){recordItem(p,r.exerciseId,r.correct,now.getTime());if(r.conceptId)concepts.set(r.conceptId,(concepts.get(r.conceptId)??true)&&r.correct);}for(const [key,good] of concepts)recordItem(p,`concept:${key}`,good,now.getTime());return {passed,xp,correct,scored:scored.length}}
+export function unlocked(p,lessons,index){return index===0||!!p.lessons[lessons[index-1].id]?.passed}
+
+// One extra exercise per due concept, only from lessons already accessible.
+export function reviewItems(p,exercises,now=Date.now()){const due=dueItems(p,exercises,now),seen=new Set(due.map(e=>e.conceptId));for(const e of exercises){if(e.conceptId&&!seen.has(e.conceptId)&&p.items[`concept:${e.conceptId}`]?.due<=now){due.push(e);seen.add(e.conceptId)}}return due;}

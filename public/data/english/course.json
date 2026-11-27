@@ -1,0 +1,25 @@
+{
+  "id": "english-a1",
+  "title": "English from Zero",
+  "level": "A1",
+  "language": "en",
+  "sourceLanguage": "es",
+  "units": [
+    {
+      "id": "unit-01",
+      "file": "units/unit-01.json"
+    },
+    {
+      "id": "unit-02",
+      "file": "units/unit-02.json"
+    },
+    {
+      "id": "unit-03",
+      "file": "units/unit-03.json"
+    },
+    {
+      "id": "unit-04",
+      "file": "units/unit-04.json"
+    }
+  ]
+}

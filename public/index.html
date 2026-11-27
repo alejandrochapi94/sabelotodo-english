@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#111522" />
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <title>Sabelotodo Lab | English Quest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar hidden" id="lessonTop">
+      <button class="icon-button exit-button" id="exitButton" aria-label="Salir de la lección">×</button>
+      <div class="lesson-progress-wrap">
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        <span class="progress-label" id="progressLabel">1 / 5</span>
+      </div>
+      <div class="lives" aria-label="Vidas restantes">
+        <span class="heart">♥</span><span id="livesCount">5</span>
+      </div>
+    </header>
+
+    <section id="homeScreen" class="home-screen"><p>Cargando curso…</p></section>
+    <section id="extraScreen" class="home-screen hidden"></section>
+    <section class="lesson-screen hidden" id="lessonScreen">
+      <div class="lesson-heading">
+        <span class="eyebrow">ENGLISH QUEST <span class="dot"></span> LEVEL 01</span>
+        <h1>Let's learn<br><span>English!</span></h1>
+      </div>
+
+      <section class="mascot-row" aria-live="polite">
+        <div class="mascot-frame" id="mascotFrame">
+          <img src="assets/sabelotodo.png" alt="Personaje de Sabelotodo Lab" class="mascot" id="mascotImage">
+          <span class="mascot-sparkle sparkle-one">✦</span>
+          <span class="mascot-sparkle sparkle-two">✦</span>
+        </div>
+        <div class="speech-bubble" id="mascotMessage">
+          <span class="bubble-name">Sabelotodo</span>
+          <p>¡Hola! Soy tu compañero de aprendizaje. ¿Listo para comenzar?</p>
+        </div>
+      </section>
+
+      <section class="question-card" id="questionCard">
+        <div class="question-meta">
+          <span class="question-tag">TRADUCCIÓN</span>
+          <span class="xp-chip">✦ <b>+10 XP</b></span>
+        </div>
+        <h2 id="questionText">¿Cómo se dice <span>“Buenos días”</span> en inglés?</h2>
+        <button class="audio-button" id="audioButton" type="button">
+          <span class="audio-icon">♫</span>
+          <span>Escuchar pronunciación</span>
+          <span class="audio-play">▶</span>
+        </button>
+        <div class="answers" id="answers"></div><button id="skipButton" class="clear-words hidden" type="button">Omitir ejercicio (sin XP)</button>
+        <div class="feedback" id="feedback" aria-live="polite">
+          <div class="feedback-icon" id="feedbackIcon">✓</div>
+          <div class="feedback-copy">
+            <strong id="feedbackTitle">¡Muy bien!</strong>
+            <span id="feedbackText">Esa es la respuesta correcta.</span>
+          </div>
+        </div>
+        <button class="continue-button" id="continueButton" type="button" disabled>Comprobar</button>
+      </section>
+
+      <footer class="lesson-footer">
+        <span>✦ Aprende un poco cada día</span>
+        <span class="footer-brand">SABELOTODO <b>LAB</b></span>
+      </footer>
+    </section>
+
+    <section class="result-screen hidden" id="resultScreen">
+      <div class="confetti confetti-a">✦</div>
+      <div class="confetti confetti-b">✧</div>
+      <div class="result-mascot-wrap">
+        <img src="assets/sabelotodo.png" alt="Sabelotodo celebrando" class="result-mascot">
+      </div>
+      <span class="eyebrow">MISIÓN COMPLETADA</span>
+      <h1>¡Increíble<br><span>trabajo!</span></h1>
+      <p class="result-description">Has completado tu primera aventura de inglés. ¡Cada palabra cuenta!</p>
+      <div class="result-stats">
+        <div class="stat-card"><span class="stat-icon">✦</span><strong id="finalXp">50 XP</strong><small>Experiencia</small></div>
+        <div class="stat-card"><span class="stat-icon">✓</span><strong id="finalCorrect">5/5</strong><small>Correctas</small></div>
+        <div class="stat-card"><span class="stat-icon">♥</span><strong id="finalLives">5</strong><small>Vidas</small></div>
+      </div>
+      <button class="continue-button result-button" id="restartButton">Volver a jugar <span>↻</span></button>
+      <button class="continue-button secondary-button" id="homeButton">Volver al mapa</button>
+      <p class="tiny-note">Sabelotodo Lab · Tu aventura apenas comienza</p>
+    </section>
+
+    <nav id="nav" class="bottom-nav" aria-label="Navegación principal">
+      <button class="nav-item active" type="button"><span>⌂</span><small>Aprender</small></button>
+      <button class="nav-item" type="button"><span>↻</span><small>Repasar</small></button>
+      <button class="nav-item" type="button"><span>◇</span><small>Premios</small></button>
+      <button class="nav-item" type="button"><span>◉</span><small>Perfil</small></button>
+    </nav>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
